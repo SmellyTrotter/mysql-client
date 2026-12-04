@@ -1,6 +1,6 @@
 # MySQL Client
 
-macOS 上的 MySQL 桌面客户端。自己用的，按自己的习惯做。
+macOS 上的 MySQL 桌面客户端。个人用的，就按自己的习惯喜好做。
 
 <img src="assets/screenshot-main.jpg" width="760" alt="主界面：左侧连接树，右侧数据网格">
 
