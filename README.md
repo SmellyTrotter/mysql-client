@@ -1,6 +1,6 @@
 # MySQL Client
 
-macOS 上的 MySQL 桌面客户端。个人用的，就按自己的习惯喜好做。
+MySQL 桌面客户端，解决了个人工作上的很多痛点，同时提供MCP能力，让你的Agent也能操控你的DB
 
 <img src="assets/screenshot-main.jpg" width="760" alt="主界面：左侧连接树，右侧数据网格">
 
